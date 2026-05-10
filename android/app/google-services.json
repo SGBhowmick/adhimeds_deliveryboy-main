@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "483567262141",
+    "project_id": "adhimedsdelivery",
+    "storage_bucket": "adhimedsdelivery.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483567262141:android:9c13940ec178b88d2e9ad4",
+        "android_client_info": {
+          "package_name": "com.adhimedsdeliveryboyapp.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASngYBM_I3LtBD33-OSDr5r-vdJNGFt80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
